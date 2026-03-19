@@ -15,8 +15,8 @@ export default {
         },
       },
       fontFamily: {
-        serif: ['"Fraunces"', "Georgia", "serif"],
-        sans: ['"Source Sans 3"', "Helvetica Neue", "sans-serif"],
+        serif: ['"Fraunces"', "ui-serif", "Georgia", "serif"],
+        sans: ['"Source Sans 3"', "sans-serif"],
       },
       spacing: {
         18: "4.5rem",
